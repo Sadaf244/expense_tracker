@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Manim MCP Server
 
 ![Manim MCP Demo](Demo-manim-mcp.gif)
@@ -120,3 +121,7 @@ This repository is featured in the [Awesome MCP Servers](https://github.com/punk
 ## Find me at
 <a href="https://www.instagram.com/aiburner_official" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="aiburner_official" height="30" width="40" /></a>
 @aiburner_official
+=======
+# expense_tracker
+Add Expense: Record expenses with date, amount, category, and notes.    List Expenses: Retrieve transactions within a specified date range.    Expense Summarization: Calculate category-wise expense totals.    Categories Resource: Dynamically retrieve expense categories from a JSON file.
+>>>>>>> f7ab19562a48dc035c5366d2bd8b67a800c8b081
