@@ -8,8 +8,14 @@ from fastmcp import FastMCP
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
-# On a host with a persistent volume, set EXPENSES_DB_PATH to a path on that volume
-DB_PATH = os.environ.get("EXPENSES_DB_PATH", os.path.join(BASE_DIR, "expenses.db"))
+DATA_DIR = os.environ.get("DATA_DIR", "/tmp/expense_tracker")
+
+os.makedirs(DATA_DIR, exist_ok=True)
+
+DB_PATH = os.environ.get(
+    "EXPENSES_DB_PATH",
+    os.path.join(DATA_DIR, "expenses.db")
+)
 CATEGORIES_PATH = os.path.join(BASE_DIR, "categories.json")
 
 DEFAULT_CATEGORIES = {
