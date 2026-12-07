@@ -1,1 +1,15 @@
-*_pycache_/
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Your expense data
+expenses.db
+
+# Environment variables / secrets
+.env
+
+# Editor
+.vscode/

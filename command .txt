@@ -1,0 +1,3 @@
+fastmcp dev inspector main.py
+npx @modelcontextprotocol/inspector
+uv run main.py
